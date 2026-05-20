@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background: linear-gradient(135deg, #0A2540 0%, #1E3A8A 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .glass-card {
+            background: rgba(31, 41, 55, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 40px 100px -10px rgba(0, 0, 0, 0.4);
+        }
+        .gold-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+        .animate-check {
+            stroke-dasharray: 100;
+            stroke-dashoffset: 100;
+            animation: dash 1s ease-in-out forwards;
+        }
+        @keyframes dash {
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "on-background": "#d9e3f6",
+                        "on-primary-fixed": "#001c37",
+                        "surface-light": "#F8F1E9",
+                        "surface": "#091421",
+                        "primary-fixed": "#d2e4ff",
+                        "surface-container": "#16202e",
+                        "on-surface": "#d9e3f6",
+                        "secondary-container": "#af8d11",
+                        "inverse-on-surface": "#27313f",
+                        "surface-dim": "#091421",
+                        "on-secondary": "#3c2f00",
+                        "on-primary-fixed-variant": "#314865",
+                        "on-tertiary-fixed-variant": "#264191",
+                        "surface-bright": "#303a48",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary": "#05297a",
+                        "background": "#091421",
+                        "surface-container-high": "#212b39",
+                        "inverse-surface": "#d9e3f6",
+                        "surface-container-low": "#121c2a",
+                        "surface-container-highest": "#2b3544",
+                        "on-secondary-container": "#342800",
+                        "outline": "#8e9198",
+                        "gold-muted": "#C89F4A",
+                        "on-tertiary-fixed": "#00164e",
+                        "navy-light": "#28426A",
+                        "tertiary-container": "#001d61",
+                        "primary-container": "#0a2540",
+                        "on-tertiary-container": "#6f87db",
+                        "on-error": "#690005",
+                        "secondary": "#e9c349",
+                        "on-primary-container": "#768dad",
+                        "outline-variant": "#43474d",
+                        "midnight-deep": "#022648",
+                        "surface-container-lowest": "#050f1c",
+                        "tertiary-fixed": "#dce1ff",
+                        "tertiary": "#b6c4ff",
+                        "primary-fixed-dim": "#b0c8eb",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#2b3544",
+                        "on-secondary-fixed-variant": "#574500",
+                        "inverse-primary": "#49607e",
+                        "on-primary": "#19324d",
+                        "on-secondary-fixed": "#241a00",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#b0c8eb",
+                        "tertiary-fixed-dim": "#b6c4ff",
+                        "on-surface-variant": "#c4c6ce",
+                        "primary": "#b0c8eb",
+                        "secondary-fixed": "#ffe088"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "max-width": "1280px",
+                        "margin-mobile": "20px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Newsreader"],
+                        "headline-lg-mobile": ["Newsreader"],
+                        "body-md": ["Work Sans"],
+                        "body-lg": ["Work Sans"],
+                        "headline-md": ["Newsreader"],
+                        "headline-lg": ["Newsreader"],
+                        "label-md": ["Work Sans"],
+                        "label-sm": ["Work Sans"],
+                        "display-lg": ["Newsreader"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Header / TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/90 backdrop-blur-xl border-b border-secondary/20 shadow-sm">
+<div class="flex flex-row-reverse justify-between items-center w-full px-margin-desktop max-w-[1280px] mx-auto h-20">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-headline-md text-secondary tracking-tighter">إيكو ليجال إنترناشيونال</span>
+</div>
+<nav class="hidden md:flex flex-row-reverse items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">الرئيسية</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">من نحن</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">مجالات التميز</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">فريق العمل</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">إنجازاتنا</a>
+</nav>
+<button class="bg-secondary text-on-secondary px-6 py-2 font-label-md rounded-lg gold-glow active:scale-95 transition-all">
+                اطلب استشارة
+            </button>
+</div>
+</header>
+<!-- Success Content -->
+<main class="flex-grow flex items-center justify-center px-margin-mobile md:px-margin-desktop py-20 relative overflow-hidden">
+<!-- Background Accent -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="glass-card max-w-2xl w-full p-12 text-center relative z-10 border-t-2 border-t-secondary/50">
+<div class="mb-8 flex justify-center">
+<div class="w-24 h-24 rounded-full border-2 border-secondary/30 flex items-center justify-center bg-secondary/10 relative">
+<svg class="w-12 h-12 text-secondary" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path class="animate-check" d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface mb-6">شكراً لثقتكم بنا</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed max-w-lg mx-auto">
+                لقد تم استلام طلب الاستشارة الخاص بكم بنجاح. سيقوم أحد مستشارينا القانونيين بمراجعة التفاصيل والتواصل معكم خلال ٢٤ ساعة عمل لترتيب الخطوات القادمة.
+            </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<a class="min-w-[200px] bg-secondary text-on-secondary px-8 py-4 font-label-md rounded-lg gold-glow hover:opacity-90 transition-all flex items-center justify-center gap-2" href="/">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                    العودة للرئيسية
+                </a>
+<a class="min-w-[200px] border border-secondary/50 text-secondary px-8 py-4 font-label-md rounded-lg hover:bg-secondary/10 transition-all flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined">description</span>
+                    تصفح مجالاتنا
+                </a>
+</div>
+<div class="mt-12 pt-8 border-t border-secondary/10 grid grid-cols-2 gap-4">
+<div class="text-right">
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-1">الرقم الموحد</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">+966 800 123 4567</p>
+</div>
+<div class="text-right border-r border-secondary/10 pr-4">
+<p class="font-label-sm text-secondary uppercase tracking-widest mb-1">البريد الإلكتروني</p>
+<p class="font-headline-sm text-headline-sm text-on-surface">info@ecolegal.int</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="full-width relative overflow-hidden border-t border-secondary/10 bg-surface-container-lowest py-16">
+<div class="flex flex-col md:flex-row-reverse justify-between items-start gap-gutter px-margin-desktop max-w-[1280px] mx-auto w-full">
+<div class="mb-8 md:mb-0">
+<span class="font-display-lg text-headline-md text-secondary/30 select-none">إيكو ليجال إنترناشيونال</span>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4 max-w-sm">
+                    نخبة المحاماة الدولية، ندمج الخبرة العميقة بالحلول القانونية المبتكرة لحماية مصالحكم العالمية.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<div class="flex flex-col gap-3">
+<span class="font-label-md text-secondary">روابط سريعة</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors underline" href="#">المكاتب الدولية</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors underline" href="#">الإفصاحات التنظيمية</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="font-label-md text-secondary">الخصوصية</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors underline" href="#">سياسة الخصوصية</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors underline" href="#">النشرة الإخبارية</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-margin-desktop mt-12 pt-8 border-t border-secondary/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-on-surface-variant opacity-60">
+                © ٢٠٢٤ إيكو ليجال إنترناشيونال. جميع الحقوق محفوظة. نخبة المحاماة الدولية.
+            </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary transition-colors">language</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-secondary transition-colors">verified</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the card movement
+        document.addEventListener('mousemove', (e) => {
+            const card = document.querySelector('.glass-card');
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+            
+            const rotateX = (y - centerY) / 50;
+            const rotateY = (centerX - x) / 50;
+            
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        });
+
+        document.querySelector('.glass-card').addEventListener('mouseleave', () => {
+            const card = document.querySelector('.glass-card');
+            card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg)`;
+        });
+    </script>
+</body></html>

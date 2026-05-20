@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إيكو ليجال إنترناشيونال | المدونة القانونية</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-primary-container": "#768dad",
+                "inverse-on-surface": "#27313f",
+                "tertiary": "#b6c4ff",
+                "outline": "#8e9198",
+                "surface-tint": "#b0c8eb",
+                "on-tertiary-fixed-variant": "#264191",
+                "surface-container": "#16202e",
+                "surface-container-highest": "#2b3544",
+                "on-background": "#d9e3f6",
+                "secondary-fixed": "#D4AF37",
+                "on-primary-fixed-variant": "#314865",
+                "on-primary": "#0a2540",
+                "primary-container": "#0a2540",
+                "tertiary-container": "#001d61",
+                "error-container": "#93000a",
+                "on-error": "#690005",
+                "secondary": "#D4AF37",
+                "midnight-deep": "#0A2540",
+                "inverse-primary": "#49607e",
+                "surface-light": "#F8F1E9",
+                "on-surface-variant": "#c4c6ce",
+                "on-error-container": "#ffdad6",
+                "outline-variant": "#43474d",
+                "primary": "#b0c8eb",
+                "on-primary-fixed": "#001c37",
+                "error": "#ffb4ab",
+                "background": "#0A2540",
+                "navy-light": "#1E3A8A",
+                "surface-variant": "#2b3544",
+                "surface-dim": "#0A2540",
+                "gold-muted": "#C89F4A",
+                "on-secondary": "#0A2540",
+                "secondary-fixed-dim": "#D4AF37",
+                "on-secondary-fixed-variant": "#574500",
+                "surface": "#0A2540",
+                "tertiary-fixed": "#dce1ff",
+                "primary-fixed-dim": "#b0c8eb",
+                "on-surface": "#ffffff",
+                "surface-container-low": "#121c2a",
+                "inverse-surface": "#d9e3f6",
+                "on-tertiary-fixed": "#00164e",
+                "secondary-container": "#D4AF37",
+                "primary-fixed": "#d2e4ff",
+                "on-tertiary": "#05297a",
+                "surface-container-high": "#212b39",
+                "on-tertiary-container": "#6f87db",
+                "surface-bright": "#303a48",
+                "on-secondary-fixed": "#241a00",
+                "on-secondary-container": "#342800",
+                "surface-container-lowest": "#050f1c",
+                "tertiary-fixed-dim": "#b6c4ff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "max-width": "1280px",
+                "unit": "8px",
+                "margin-mobile": "20px",
+                "gutter": "24px",
+                "margin-desktop": "80px"
+        },
+        "fontFamily": {
+                "label-sm": ["Work Sans"],
+                "headline-md": ["Newsreader"],
+                "display-lg": ["Newsreader"],
+                "body-md": ["Work Sans"],
+                "body-lg": ["Work Sans"],
+                "label-md": ["Work Sans"],
+                "headline-sm": ["Newsreader"],
+                "headline-lg-mobile": ["Newsreader"],
+                "headline-lg": ["Newsreader"]
+        }
+      },
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: #0A2540;
+            background-image: radial-gradient(circle at top right, #1E3A8A, #0A2540);
+            color: #ffffff;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(30, 58, 138, 0.2);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .gold-glow:hover {
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.4);
+        }
+        .luxury-line {
+            height: 2px;
+            width: 40px;
+            background: #D4AF37;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-secondary selection:text-on-secondary">
+<!-- Section 1: TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-midnight-deep/80 backdrop-blur-xl border-b border-secondary/20 shadow-lg transition-all duration-300">
+<nav class="flex flex-row-reverse justify-between items-center w-full px-margin-desktop max-w-[1280px] mx-auto h-20">
+<!-- Brand Identity -->
+<a class="font-display-lg text-2xl text-secondary" href="index.html">إيكو ليجال إنترناشيونال</a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex flex-row-reverse items-center gap-8">
+<a class="font-body-md text-white/70 hover:text-secondary transition-all duration-300" href="index.html">الرئيسية</a>
+<a class="font-body-md text-white/70 hover:text-secondary transition-all duration-300" href="about.html">من نحن</a>
+<a class="font-body-md text-white/70 hover:text-secondary transition-all duration-300" href="practice-areas.html">مجالات التميز</a>
+<a class="font-body-md text-white/70 hover:text-secondary transition-all duration-300" href="team.html">فريق العمل</a>
+<a class="font-body-md text-white/70 hover:text-secondary transition-all duration-300" href="achievements.html">إنجازاتنا</a>
+<a class="font-body-md text-secondary border-b-2 border-secondary pb-1 font-bold" href="blog.html">المدونة</a>
+</div>
+<!-- Trailing Action -->
+<a class="active:scale-95 transition-all duration-200 bg-secondary text-midnight-deep px-6 py-2 rounded-full font-bold text-sm gold-glow inline-block" href="consultation.html">اطلب استشارة</a>
+</nav>
+</header>
+<main>
+<!-- Section 2: Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20 grayscale brightness-75" data-alt="A cinematic, low-key photograph of a luxury legal library with high mahogany bookshelves and a large classical scale of justice." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8-dA_Jv_7kqUQ6snpFy5ES9nQewVAyV42WVOFdCHEvfZXuswtvjpJJcVidccIL--JabVQzkUSr8zwHjHEaZEUCAIwDDuWAY2mMq47Wx0dBUTH4xs4gowp05lSVRRecO0SpS5uPN638DgGExuin6yT2XVrruY2pyXF5Jbq6yeiLQlnvn4kvoMi-kzjbkYxYW3wWTnsrGmX83CUHQYnO34kfs-8E9KxzsZGqyVeFWybmQ8zguhtjMcwyYq5zRxmOoRUSedNEbvltiE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-midnight-deep via-midnight-deep/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full px-margin-desktop max-w-[1280px] mx-auto text-right">
+<div class="mb-6 luxury-line"></div>
+<h1 class="font-display-lg text-5xl md:text-6xl mb-4 text-white max-w-3xl leading-tight">رؤى قانونية عابرة للحدود</h1>
+<p class="font-body-lg text-lg text-white/80 max-w-2xl leading-relaxed">
+                    نقدم تحليلات معمقة حول التحولات القانونية العالمية، مع التركيز على استدامة الأعمال والمسؤولية البيئية والنمو الاستراتيجي.
+                </p>
+</div>
+</section>
+<!-- Section 3: Search and Filter Bar -->
+<section class="mt-[-60px] relative z-20 px-margin-desktop max-w-[1280px] mx-auto">
+<div class="glass-card p-8 rounded-xl shadow-2xl border border-secondary/20">
+<div class="flex flex-col md:flex-row-reverse gap-6 items-center">
+<div class="flex-1 w-full relative">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-secondary">search</span>
+<input class="w-full bg-midnight-deep/40 border-b-2 border-secondary/30 focus:border-secondary outline-none px-12 py-4 text-white transition-colors placeholder:text-white/40" placeholder="ابحث في الدراسات والتقارير..." type="text"/>
+</div>
+<div class="flex flex-row-reverse gap-4 overflow-x-auto no-scrollbar py-2 w-full md:w-auto">
+<button class="px-6 py-2 rounded-full bg-secondary text-midnight-deep font-bold text-sm whitespace-nowrap gold-glow">الكل</button>
+<button class="px-6 py-2 rounded-full border border-secondary/30 text-white/70 hover:border-secondary hover:text-white transition-all text-sm whitespace-nowrap">التشريعات</button>
+<button class="px-6 py-2 rounded-full border border-secondary/30 text-white/70 hover:border-secondary hover:text-white transition-all text-sm whitespace-nowrap">دراسات الحالة</button>
+<button class="px-6 py-2 rounded-full border border-secondary/30 text-white/70 hover:border-secondary hover:text-white transition-all text-sm whitespace-nowrap">الذكاء الاصطناعي</button>
+<button class="px-6 py-2 rounded-full border border-secondary/30 text-white/70 hover:border-secondary hover:text-white transition-all text-sm whitespace-nowrap">المكاتب الدولية</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Featured Article -->
+<section class="py-24 px-margin-desktop max-w-[1280px] mx-auto">
+<div class="flex flex-col items-center mb-16">
+<span class="material-symbols-outlined text-secondary text-[64px] mb-4">gavel</span>
+<h2 class="font-headline-md text-3xl text-white text-center mb-2">أبرز المقالات</h2>
+<div class="luxury-line mx-auto"></div>
+</div>
+<div class="group relative grid grid-cols-1 lg:grid-cols-2 gap-0 glass-card rounded-2xl overflow-hidden border border-secondary/20 hover:border-secondary/40 transition-all duration-500">
+<div class="h-[400px] lg:h-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90" data-alt="A futuristic, high-contrast digital globe glowing with network lines in deep emerald and gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkdsAacW1Z6wKxN6uiy5mAaHUK_ZW0G-IoLA-P7jur4WSCfG1__SyjYJP6xdJ0ibUxjBKjaXCptUMobumBC4BUnkf0wUnGFa-O6OwO1_RI6NxUddMfXzQe-ZptQtc1kncuPQ1M1gzcpGs75PigIv5ehBYf4lmBG_mYaSlkEfKHprFnxJvUw1nSUPSPAur62TZo3D0aDloLpop1dmxvZt0Nm4FpuHhtL0EM_cMVoBhcGDe8iCyjhPduJdcudZf2-SzK2J7njctkhFc"/>
+</div>
+<div class="p-12 flex flex-col justify-center text-right">
+<span class="text-secondary font-bold text-xs mb-4 tracking-[0.2em] uppercase">قانون المناخ</span>
+<h3 class="font-headline-md text-3xl md:text-4xl mb-6 leading-tight group-hover:text-secondary transition-colors text-white">تأثير اتفاقيات التغير المناخي على الاستثمارات الدولية</h3>
+<p class="font-body-md text-white/70 mb-8 leading-relaxed">
+                        تحليل شامل للتحولات الهيكلية في عقود الاستثمار الدولية في ظل الالتزامات البيئية الجديدة، وكيف يمكن للشركات حماية أصولها مع الامتثال الكامل للمعايير الدولية.
+                    </p>
+<div class="flex justify-start">
+<button class="flex items-center gap-2 text-secondary group/btn transition-all">
+<span class="font-bold text-sm border-b border-secondary/50 hover:border-secondary pb-1">قراءة المقال بالكامل</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:-translate-x-2 transition-transform">arrow_back</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Article Grid -->
+<section class="pb-24 px-margin-desktop max-w-[1280px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Article Card 1 -->
+<div class="glass-card rounded-xl overflow-hidden border border-secondary/10 hover:border-secondary/40 transition-all duration-300 flex flex-col group">
+<div class="h-60 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-500" data-alt="A professional high-angle shot of a corporate boardroom table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz_X1hK_pyBNWXqRmVeU4_vQ7MpF1OEK53ne6uMjTeXDp2SaWAMJapzv_6Cx7RTZLtnH37qxxCyJvG9oMfKvRiZ05iVOdD7bVAfJ2itASPOuSjy0v8ZS5IFF-n3KtBFvZ1TFi7RR5-EpbUUKLIVgESNNOGy8nMC_vfqIWXmhZ8ai9iYA0y89xlVxEm9Q4Rn-0bmiRZiRNfGf7or_x0-_Js3ufnA1eAFCevGe0KOafcnEvQWnOskyXgSAZHtXpgemx6LAl5SOlJXGI"/>
+<div class="absolute top-4 right-4 bg-secondary text-midnight-deep px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">ESG</div>
+</div>
+<div class="p-8 flex flex-col flex-grow text-right">
+<h4 class="font-headline-md text-xl mb-3 text-white group-hover:text-secondary transition-colors cursor-pointer">معايير ESG: من الاختيار إلى الالتزام القانوني</h4>
+<p class="font-body-md text-white/60 mb-6 line-clamp-3">تطور الأطر التنظيمية للحوكمة البيئية والاجتماعية وحوكمة الشركات في الأسواق الناشئة والمتقدمة.</p>
+<a class="mt-auto text-secondary font-bold text-xs flex items-center gap-2 group/link" href="#">
+<span class="border-b border-transparent group-hover/link:border-secondary transition-all">اكتشف المزيد</span>
+<span class="material-symbols-outlined text-xs">arrow_back</span>
+</a>
+</div>
+</div>
+<!-- Article Card 2 -->
+<div class="glass-card rounded-xl overflow-hidden border border-secondary/10 hover:border-secondary/40 transition-all duration-300 flex flex-col group">
+<div class="h-60 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-500" data-alt="A microscopic view of a leaf's cellular structure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcvCmLaxQbZk_5G1AvPot2GI_ReTpMroTDu_pq1C0x_ijoiAMAAuHi2CA_nL8C9iCP1pJMl_emw7oQM-zV0--3_kcTXGq14HGp8yFvcnhbTpEvGwoog1WFDiIzVVIx3Gboo35JVoIeFtLBQGLJprVRdQR_CozNd3n5PbarprItNRbS38njZUsmj_5i3HS4gck2liHRX2YT6azXKCJlgEECCfdshXJFtJ2Wt8tlaPHSLs1MOqNbEWa_qlGG6VYBYxcK64zHm7ji91I"/>
+<div class="absolute top-4 right-4 bg-secondary text-midnight-deep px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">الابتكار الأخضر</div>
+</div>
+<div class="p-8 flex flex-col flex-grow text-right">
+<h4 class="font-headline-md text-xl mb-3 text-white group-hover:text-secondary transition-colors cursor-pointer">حماية الابتكارات الخضراء في عالم معولم</h4>
+<p class="font-body-md text-white/60 mb-6 line-clamp-3">استراتيجيات الملكية الفكرية لتقنيات الطاقة المتجددة وكيفية مواجهة التقليد الدولي.</p>
+<a class="mt-auto text-secondary font-bold text-xs flex items-center gap-2 group/link" href="#">
+<span class="border-b border-transparent group-hover/link:border-secondary transition-all">اكتشف المزيد</span>
+<span class="material-symbols-outlined text-xs">arrow_back</span>
+</a>
+</div>
+</div>
+<!-- Article Card 3 -->
+<div class="glass-card rounded-xl overflow-hidden border border-secondary/10 hover:border-secondary/40 transition-all duration-300 flex flex-col group">
+<div class="h-60 relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-500" data-alt="An abstract visual of a large industrial wind turbine blade." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHfjjwAdt5--CdfNkK9mzHUxiurYyhtGW8yq0B7tgavn53jbwPG7lz7f0Ft7gUnN7pfuerb35by39qHkutnd3gHHkwQv8r26whixo5xdhJSF9Unwf89fAU6ST_M6PDkdchKjoGpMa7cVV_eiAiAr3nPJK1uWjwsHXrIz9QGG7yeIzzk6tbDyMAMKvcJCiZeIPTdH7t6GTTNoIOojnbXDQgTYUuyutt22ic0KsdCgy4k9e1q7DVi9y4xzzjNQvgpjtjDYgeNqrt8PE"/>
+<div class="absolute top-4 right-4 bg-secondary text-midnight-deep px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest">الطاقة</div>
+</div>
+<div class="p-8 flex flex-col flex-grow text-right">
+<h4 class="font-headline-md text-xl mb-3 text-white group-hover:text-secondary transition-colors cursor-pointer">تسوية منازعات مشروعات الطاقة الكبرى</h4>
+<p class="font-body-md text-white/60 mb-6 line-clamp-3">آليات التحكيم الدولي الفعالة في مشاريع البنية التحتية للطاقة وتجنب المخاطر التعاقدية.</p>
+<a class="mt-auto text-secondary font-bold text-xs flex items-center gap-2 group/link" href="#">
+<span class="border-b border-transparent group-hover/link:border-secondary transition-all">اكتشف المزيد</span>
+<span class="material-symbols-outlined text-xs">arrow_back</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Newsletter Subscription -->
+<section class="py-24 relative overflow-hidden">
+<div class="absolute inset-0 bg-navy-light/10 z-0"></div>
+<div class="relative z-10 px-margin-desktop max-w-[1280px] mx-auto text-center">
+<div class="max-w-3xl mx-auto space-y-8 glass-card p-16 rounded-3xl border border-secondary/20">
+<span class="material-symbols-outlined text-secondary text-6xl">mail</span>
+<h2 class="font-display-lg text-4xl md:text-5xl leading-tight text-white">انضم إلى نشرتنا الإخبارية القانونية</h2>
+<p class="font-body-lg text-lg text-white/70">تحليلات دورية تصلك مباشرة من خبراء القانون الدولي والاستدامة.</p>
+<form class="flex flex-col md:flex-row-reverse gap-4 max-w-xl mx-auto mt-10">
+<input class="flex-1 bg-midnight-deep/50 border-b border-secondary/30 focus:border-secondary outline-none py-4 px-4 text-white placeholder:text-white/40 transition-colors rounded-t-lg" placeholder="عنوان البريد الإلكتروني" type="email"/>
+<button class="bg-secondary text-midnight-deep px-10 py-4 rounded-full font-bold text-sm gold-glow active:scale-95 transition-all">اشتراك الآن</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Section 7: Unified Footer -->
+<footer class="full-width relative overflow-hidden border-t border-secondary/20 bg-midnight-deep">
+<div class="flex flex-col md:flex-row-reverse justify-between items-start gap-12 px-margin-desktop py-24 max-w-[1280px] mx-auto w-full">
+<div class="space-y-6 max-w-sm text-right">
+<div class="font-display-lg text-3xl text-secondary/40 select-none">إيكو ليجال إنترناشيونال</div>
+<p class="font-body-md text-white/60">
+                    مكتب المحاماة الدولي الرائد في قضايا الاستدامة والحوكمة العالمية. نجمع بين الخبرة القانونية والوعي البيئي لبناء مستقبل قانوني أفضل.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-16 text-right">
+<div class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-sm mb-2">المؤسسة</span>
+<a class="text-sm text-white/60 hover:text-secondary transition-colors duration-200" href="contact.html">المكاتب الدولية</a>
+<a class="text-sm text-white/60 hover:text-secondary transition-colors duration-200" href="#">الإفصاحات التنظيمية</a>
+<a class="text-sm text-white/60 hover:text-secondary transition-colors duration-200" href="index.html">النشرة الإخبارية</a>
+<a class="text-sm text-white/60 hover:text-secondary transition-colors duration-200" href="about.html">سياسة الخصوصية</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-sm mb-2">تواصل معنا</span>
+<span class="text-sm text-white/60">الرياض، المملكة العربية السعودية</span>
+<span class="text-sm text-white/60">لندن، المملكة المتحدة</span>
+<span class="text-sm text-white/60">بريد: info@ecolegal.int</span>
+</div>
+</div>
+</div>
+<div class="w-full text-center py-8 border-t border-white/5">
+<p class="text-xs text-white/40">© ٢٠٢٤ إيكو ليجال إنترناشيونال. جميع الحقوق محفوظة. نخبة المحاماة الدولية.</p>
+</div>
+</footer>
+<!-- Section 8: Floating AI Legal Assistant -->
+<div class="fixed bottom-8 left-8 z-[100] group" id="ai-assistant">
+<!-- Floating Button -->
+<button class="relative w-16 h-16 rounded-full bg-navy-light border border-secondary shadow-2xl flex items-center justify-center hover:scale-110 transition-all duration-300 gold-glow" onclick="toggleChat()">
+<div class="absolute inset-0 rounded-full border-2 border-secondary/30 animate-ping opacity-20"></div>
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</button>
+<!-- Chat Interface (Hidden by default) -->
+<div class="hidden absolute bottom-20 left-0 w-80 h-[500px] bg-midnight-deep/95 backdrop-blur-2xl border border-secondary/20 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.5)] flex flex-col overflow-hidden transition-all duration-500 origin-bottom-left" id="chat-window">
+<div class="p-4 bg-navy-light/40 border-b border-secondary/10 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+<span class="font-bold text-xs text-secondary">مساعدنا الذكي</span>
+</div>
+<button class="text-white/60 hover:text-white" onclick="toggleChat()">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<div class="flex-1 p-4 overflow-y-auto flex flex-col gap-4 text-right">
+<div class="bg-navy-light/20 p-3 rounded-lg rounded-tr-none text-sm text-white/80 border border-white/5">
+                    مرحباً بك في إيكو ليجال. كيف يمكنني مساعدتك في استفساراتك القانونية اليوم؟
+                </div>
+<div class="bg-secondary/10 p-3 rounded-lg rounded-tl-none self-end text-sm text-secondary ml-8 border border-secondary/20">
+                    أبحث عن معلومات حول تشريعات الهيدروجين الأخضر.
+                </div>
+<div class="bg-navy-light/20 p-3 rounded-lg rounded-tr-none text-sm text-white/80 border border-white/5">
+                    بالتأكيد. لدينا دراسة حالة حديثة حول هذا الموضوع. هل ترغب في الاطلاع عليها؟
+                </div>
+</div>
+<div class="p-4 border-t border-white/5">
+<div class="relative">
+<input class="w-full bg-midnight-deep/50 border border-white/10 rounded-full py-2 px-4 pr-10 text-sm text-white focus:border-secondary outline-none" placeholder="اكتب سؤالك هنا..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-secondary cursor-pointer">send</span>
+</div>
+</div>
+</div>
+</div>
+<script>
+        function toggleChat() {
+            const chatWindow = document.getElementById('chat-window');
+            chatWindow.classList.toggle('hidden');
+            if(!chatWindow.classList.contains('hidden')) {
+                chatWindow.classList.add('animate-in', 'fade-in', 'slide-in-from-bottom-4');
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16', 'bg-midnight-deep/95');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.add('h-20');
+                header.classList.remove('h-16', 'bg-midnight-deep/95');
+            }
+        });
+    </script>
+</body></html>

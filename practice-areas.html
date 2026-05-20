@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مجالات التميز | إيكو ليجال إنترناشيونال</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --midnight-deep: #0A2540;
+            --midnight-light: #1E3A8A;
+            --royal-gold: #D4AF37;
+            --gold-glow: rgba(212, 175, 55, 0.4);
+        }
+        body {
+            background-color: var(--midnight-deep);
+            background: radial-gradient(circle at top right, var(--midnight-light) 0%, var(--midnight-deep) 100%);
+            color: #ffffff;
+            font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        .font-display-lg { font-family: 'Newsreader', serif; }
+        .font-headline-md { font-family: 'Newsreader', serif; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: var(--royal-gold);
+            background: rgba(255, 255, 255, 0.06);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+            transform: translateY(-8px);
+        }
+
+        .gold-btn {
+            background: var(--royal-gold);
+            color: var(--midnight-deep);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+        }
+        .gold-btn:hover {
+            box-shadow: 0 0 25px var(--gold-glow);
+            transform: scale(1.02);
+            filter: brightness(1.1);
+        }
+
+        .premium-gradient-text {
+            background: linear-gradient(to bottom, #F9E79F, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes pulse-gold {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+        }
+        .pulse-active {
+            animation: pulse-gold 2s infinite;
+        }
+
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#D4AF37",
+                        "secondary": "#D4AF37",
+                        "on-primary": "#0A2540",
+                        "background": "#0A2540",
+                        "surface": "rgba(255, 255, 255, 0.03)",
+                        "on-surface": "#ffffff",
+                        "on-surface-variant": "#cbd5e1"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Newsreader"],
+                        "body-md": ["IBM Plex Sans Arabic"],
+                        "label-sm": ["IBM Plex Sans Arabic"],
+                        "headline-md": ["Newsreader"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-background/80 backdrop-blur-2xl border-b border-primary/20">
+<div class="flex flex-row-reverse justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-8">
+<div class="font-display-lg text-2xl text-primary font-bold select-none tracking-tight cursor-pointer" onclick="window.location.href='index.html'">إيكو ليجال إنترناشيونال</div>
+<nav class="hidden md:flex flex-row-reverse gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-body-md text-sm" href="index.html">الرئيسية</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-body-md text-sm" href="about.html">من نحن</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-bold font-body-md text-sm" href="practice-areas.html">مجالات التميز</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-body-md text-sm" href="team.html">فريق العمل</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-body-md text-sm" href="achievements.html">إنجازاتنا</a>
+<a class="text-on-surface-variant hover:text-primary transition-all duration-300 font-body-md text-sm" href="blog.html">المدونة</a>
+</nav>
+</div>
+<button class="gold-btn px-6 py-2 font-bold text-sm" onclick="window.location.href='consultation.html'">
+            اطلب استشارة
+        </button>
+</div>
+</header>
+<main class="relative">
+<!-- Hero Section -->
+<section class="relative pt-24 pb-16 overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/10 blur-[150px] rounded-full"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 text-center">
+<span class="font-label-sm text-label-sm text-primary tracking-[0.3em] block mb-4 uppercase">نخبة المحاماة الدولية</span>
+<h1 class="font-display-lg text-[64px] leading-tight mb-6 text-white">مجالات التميز والريادة</h1>
+<div class="w-24 h-0.5 bg-primary mx-auto mb-8 shadow-[0_0_10px_var(--gold-glow)]"></div>
+<p class="font-body-lg text-on-surface-variant max-w-3xl mx-auto leading-relaxed text-lg">
+                نحن نجمع بين الخبرة القانونية العميقة والمنظور العالمي لتقديم حلول استراتيجية في أكثر القضايا تعقيداً، ملتزمين بأعلى معايير الحوكمة والعدالة البيئية والاقتصادية.
+            </p>
+</div>
+</section>
+<!-- Practice Areas Grid -->
+<section class="pb-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Area 1 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">balance</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">التحكيم التجاري والاستثماري الدولي</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">تمثيل الشركات المتعددة الجنسيات والدول في منازعات التحكيم الكبرى، مع التركيز على حماية الاستثمارات العابرة للحدود.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Area 2 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">monetization_on</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">القضايا الاقتصادية الكبرى</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">إدارة الملفات الاقتصادية الحساسة والنزاعات المتعلقة بالأسواق المالية والمنافسة ومنع الاحتكار على مستوى دولي.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Area 3 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">business_center</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">الشركات والاستثمار</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">تقديم الدعم القانوني في عمليات الاندماج والاستحواذ، وهيكلة الصفقات، وتأسيس الكيانات القانونية ذات الهياكل المعقدة.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Area 4 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">account_balance</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">المنازعات الضريبية والجمركية</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">الترافع والتمثيل القانوني في قضايا الضرائب المعقدة والنزاعات الجمركية الدولية لضمان الامتثال المالي والأمان القانوني.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Area 5 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">verified_user</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">الحوكمة والامتثال</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">تطوير أطر الحوكمة المؤسسية وضمان التزام الشركات بالمعايير البيئية والاجتماعية والحوكمة (ESG) العالمية.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Area 6 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group rounded-xl">
+<span class="material-symbols-outlined text-6xl text-primary" style="font-variation-settings: 'FILL' 0;">description</span>
+<h3 class="font-headline-md text-2xl group-hover:text-primary transition-colors text-white">صياغة ومراجعة العقود</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">صياغة الاتفاقيات القانونية متعددة اللغات بدقة متناهية تضمن حفظ الحقوق وتفادي النزاعات المستقبلية.</p>
+<div class="mt-auto pt-6 border-t border-primary/10 w-full flex justify-between items-center">
+<span class="font-label-sm text-primary cursor-pointer hover:underline">التفاصيل</span>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-all transform group-hover:translate-x-2">arrow_back</span>
+</div>
+</div>
+<!-- Featured Area 7 -->
+<div class="glass-card p-10 flex flex-col items-start gap-6 group lg:col-span-3 rounded-xl">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-10 w-full">
+<span class="material-symbols-outlined text-8xl text-primary" style="font-variation-settings: 'FILL' 0;">gavel</span>
+<div class="flex-1">
+<h3 class="font-headline-md text-4xl group-hover:text-primary transition-colors mb-4 text-white">القضايا المدنية والتجارية والجنائية</h3>
+<p class="font-body-lg text-on-surface-variant text-lg leading-relaxed">تقديم الدفاع القانوني المتكامل في مختلف درجات التقاضي، مع تركيز خاص على الجرائم الاقتصادية والقضايا المدنية الكبرى التي تمس كيان الأعمال.</p>
+</div>
+<button class="gold-btn px-10 py-5 font-bold text-lg rounded-lg">
+                        استكشاف الخدمات
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Visual Spacer -->
+<section class="relative py-section-gap overflow-hidden flex justify-center items-center bg-background/50">
+<div class="absolute inset-0 flex justify-center items-center opacity-10 select-none pointer-events-none">
+<span class="material-symbols-outlined text-[600px] text-primary">security</span>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h2 class="font-display-lg text-4xl text-primary mb-6 italic opacity-90">"العدالة ليست مجرد إجراء، بل هي ميثاق التميز."</h2>
+<div class="w-16 h-1 bg-primary mx-auto shadow-[0_0_15px_var(--gold-glow)]"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="full-width relative overflow-hidden border-t border-primary/20 bg-background/40 backdrop-blur-xl">
+<div class="flex flex-col md:flex-row-reverse justify-between items-start gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto w-full">
+<div class="flex flex-col gap-6 max-w-sm">
+<div class="font-display-lg text-3xl text-primary select-none opacity-50 cursor-pointer" onclick="window.location.href='index.html'">إيكو ليجال إنترناشيونال</div>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                نحن نؤمن بالقوة القانونية التي تحمي البيئة وتعزز الاستدامة العالمية. مكاتبنا في دبي، لندن، ونيويورك تعمل كجسر للعدالة الدولية.
+            </p>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-primary/30 flex items-center justify-center cursor-pointer hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined text-primary text-sm">public</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-primary/30 flex items-center justify-center cursor-pointer hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-primary uppercase tracking-widest text-xs font-bold">المكتب</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="contact.html">المكاتب الدولية</a></li>
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="achievements.html">الإفصاحات التنظيمية</a></li>
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="#">المهن</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-primary uppercase tracking-widest text-xs font-bold">قانوني</h4>
+<ul class="flex flex-col gap-2">
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="contact.html">سياسة الخصوصية</a></li>
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="achievements.html">الشروط والأحكام</a></li>
+<li><a class="font-label-sm text-on-surface-variant hover:text-primary transition-colors text-sm" href="#">الكوكيز</a></li>
+</ul>
+</div>
+</div>
+<div class="w-full md:w-auto">
+<h4 class="font-label-sm text-primary uppercase tracking-widest mb-4 text-xs font-bold">النشرة الإخبارية</h4>
+<div class="flex items-center border-b border-primary/30 pb-2">
+<input class="bg-transparent border-none focus:ring-0 text-white placeholder:text-on-surface-variant/50 w-full text-sm" placeholder="بريدك الإلكتروني" type="email"/>
+<button class="text-primary font-bold px-4 py-1 hover:text-white transition-colors text-sm">اشتراك</button>
+</div>
+</div>
+</div>
+<div class="px-margin-desktop py-8 border-t border-primary/10 text-center max-w-container-max mx-auto">
+<p class="font-label-sm text-[10px] text-on-surface-variant/40 tracking-wider">
+            © ٢٠٢٤ إيكو ليجال إنترناشيونال. جميع الحقوق محفوظة. نخبة المحاماة الدولية.
+        </p>
+</div>
+</footer>
+<!-- Floating Smart Consultant -->
+<div class="fixed bottom-8 left-8 z-[100] group cursor-pointer" id="ai-consultant">
+<div class="relative">
+<div class="w-20 h-20 rounded-full border-2 border-primary overflow-hidden bg-background glass-card pulse-active transition-transform duration-300 group-hover:scale-110">
+<img alt="الخبير القانوني الذكي" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhTJWgPCPNeLki4Y-9J_POSFANq5IXXgOW19uAPOye-PjxdwM0JAf2q0uJNLcRBfs43PLlep6mlPYYbdzVFyu4XREyU_U8Oo1Y-0p1fVqp53Lr9pjpJItlbGH8E4bQr6DG4OtQGrdTMvHGYEYhk7ON-RXEDqDWfohSwXgrmuHNmjrDdTrmKaAFC1st2JTkAi2C3XSH4hqF2-ZiobL9JOu9YvU-AJluJPhy4_nzA1XZEM0uAKo0Cc0716Nw"/>
+</div>
+<!-- Tooltip -->
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none whitespace-nowrap">
+<div class="bg-primary text-on-primary px-4 py-2 text-xs font-bold rounded-lg shadow-xl">
+                تحدث مع مستشارك القانوني الذكي
+            </div>
+</div>
+</div>
+</div>
+<!-- AI Chat Modal -->
+<div class="fixed bottom-32 left-8 w-[380px] h-[550px] glass-card border border-primary/30 rounded-2xl z-[101] shadow-2xl flex flex-col hidden opacity-0 translate-y-4 transition-all duration-300" id="chat-modal" style="background: rgba(10, 37, 64, 0.9);">
+<div class="p-4 border-b border-primary/20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full border border-primary overflow-hidden">
+<img alt="محامي ذكي" src="https://lh3.googleusercontent.com/aida/ADBb0uhTJWgPCPNeLki4Y-9J_POSFANq5IXXgOW19uAPOye-PjxdwM0JAf2q0uJNLcRBfs43PLlep6mlPYYbdzVFyu4XREyU_U8Oo1Y-0p1fVqp53Lr9pjpJItlbGH8E4bQr6DG4OtQGrdTMvHGYEYhk7ON-RXEDqDWfohSwXgrmuHNmjrDdTrmKaAFC1st2JTkAi2C3XSH4hqF2-ZiobL9JOu9YvU-AJluJPhy4_nzA1XZEM0uAKo0Cc0716Nw"/>
+</div>
+<div>
+<h5 class="font-bold text-sm text-primary">إيكو ليجال بوت</h5>
+<span class="text-[10px] text-on-surface-variant flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-primary rounded-full animate-pulse"></span> متصل الآن
+                </span>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors" onclick="toggleChat()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-4 text-sm font-body-md" id="chat-messages">
+<div class="bg-primary/10 border border-primary/20 p-4 rounded-xl rounded-bl-none ml-8 text-on-surface">
+            مرحباً بك في إيكو ليجال. أنا مستشارك الرقمي، كيف يمكنني مساعدتك في استكشاف مجالات تميزنا اليوم؟
+        </div>
+</div>
+<div class="p-4 border-t border-primary/20">
+<div class="flex gap-2">
+<input class="flex-1 bg-white/5 border border-primary/20 rounded-lg text-sm focus:ring-primary focus:border-primary placeholder:text-on-surface-variant/40 text-white" placeholder="اكتب سؤالك هنا..." type="text"/>
+<button class="w-10 h-10 gold-btn rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+    function toggleChat() {
+        const modal = document.getElementById('chat-modal');
+        if (modal.classList.contains('hidden')) {
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0', 'translate-y-4');
+            }, 10);
+        } else {
+            modal.classList.add('opacity-0', 'translate-y-4');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+    }
+
+    document.getElementById('ai-consultant').addEventListener('click', toggleChat);
+
+    // Subtle parallax effect
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        document.querySelectorAll('.material-symbols-outlined').forEach(icon => {
+            if(icon.innerText === 'security') {
+                icon.style.transform = `translateY(${scrolled * 0.1}px) rotate(${scrolled * 0.02}deg)`;
+            }
+        });
+    });
+</script>
+</body></html>

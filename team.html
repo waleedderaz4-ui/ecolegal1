@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>فريقنا | إيكو ليغال إنترناشيونال</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,ital,wght@6..72,0,200..800;1,200..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#D4AF37", // Warm Gold
+                    "on-primary": "#050f1c",
+                    "primary-container": "#D4AF37",
+                    "on-primary-container": "#050f1c",
+                    "background": "#0A2540", // Luxury Midnight Blue
+                    "surface": "#091421",
+                    "surface-variant": "#121c2a",
+                    "on-surface": "#e2e3e0",
+                    "on-surface-variant": "#c0c8c3",
+                    "secondary": "#D4AF37", // Gold as secondary too for consistency in this theme
+                    "outline": "#D4AF374D",
+                    "outline-variant": "#1E3A8A",
+                    "surface-container": "#121c2a",
+                    "surface-container-low": "#0d1724",
+                    "surface-container-lowest": "#050f1c",
+                    "surface-container-high": "#1a2533",
+                    "surface-container-highest": "#24303f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "margin-desktop": "60px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Newsreader"],
+                    "display-lg-mobile": ["Newsreader"],
+                    "display-lg": ["Newsreader"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-uppercase": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-uppercase": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background: linear-gradient(135deg, #0A2540 0%, #1E3A8A 100%); color: #e2e3e0; min-height: 100vh; overflow-x: hidden; }
+        .glass-card { background: rgba(18, 28, 42, 0.4); backdrop-filter: blur(20px); border: 1px solid rgba(212, 175, 55, 0.15); transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+        .glass-card:hover { border-color: rgba(212, 175, 55, 0.5); box-shadow: 0 0 40px rgba(212, 175, 55, 0.1); transform: translateY(-12px); }
+        .hero-gradient { background: radial-gradient(circle at center, rgba(30, 58, 138, 0.3) 0%, transparent 70%); }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes revealText { from { opacity: 0; transform: translateY(10px); filter: blur(5px); } to { opacity: 1; transform: translateY(0); filter: blur(0); } }
+        .animate-fade-up { animation: fadeInUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+        .animate-reveal { animation: revealText 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+        .filter-underline { position: relative; }
+        .filter-underline::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: #D4AF37; transition: width 0.3s ease; }
+        .active-tab::after { width: 100%; }
+        .view-profile-btn { background: transparent; transition: all 0.4s ease; border: 1px solid rgba(212, 175, 55, 0.3); }
+        .glass-card:hover .view-profile-btn { background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%); border-color: transparent; color: #050f1c; }
+        @keyframes pulse-gold { 0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); } 70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); } 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); } }
+        .ai-orb-pulse { animation: pulse-gold 2s infinite; }
+    </style>
+</head>
+<body class="font-body-md">
+<!-- TopNavBar Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface-container-lowest/60 backdrop-blur-3xl border-b border-primary/20 shadow-2xl">
+<nav class="flex justify-between items-center px-margin-desktop py-unit-2 max-w-container-max mx-auto">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-primary hover:opacity-80 transition-opacity" href="index.html">
+            ECO LEGAL
+        </a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface hover:text-primary transition-colors font-label-uppercase text-label-uppercase" href="contact.html">Contact</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-uppercase text-label-uppercase" href="achievements.html">Global Offices</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-uppercase text-label-uppercase" href="blog.html">Insights</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-uppercase text-label-uppercase" href="team.html">Attorneys</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-uppercase text-label-uppercase" href="services.html">Practice Areas</a>
+</div>
+<div class="flex items-center gap-gutter">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-on-surface transition-all">language</span>
+<a class="bg-primary text-on-primary px-6 py-2 font-label-uppercase text-label-uppercase rounded-DEFAULT hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] hover:brightness-110 transition-all block" href="consultation.html">
+                Consultation
+            </a>
+</div>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="relative px-margin-desktop max-w-container-max mx-auto text-center py-section-gap hero-gradient">
+<div class="max-w-3xl mx-auto">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 animate-reveal">نخبة العقول القانونية</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant opacity-80 leading-relaxed">
+                نجمع بين الخبرة الدولية والرؤية الاستراتيجية لتقديم حلول قانونية تتجاوز الحدود. فريقنا المكون من كبار الخبراء ملتزم بالتميز والسرية التامة في كل قضية.
+            </p>
+</div>
+</section>
+<!-- Filter Tabs -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-20">
+<div class="flex flex-wrap justify-center gap-8 border-outline-variant pb-4 border-b-[1px]">
+<button class="font-label-uppercase text-label-uppercase text-on-surface hover:text-primary transition-all active-tab pb-4 filter-underline">الكل</button>
+<button class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-primary transition-all pb-4 filter-underline">شركاء</button>
+<button class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-primary transition-all pb-4 filter-underline">مستشارون</button>
+<button class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-primary transition-all pb-4 filter-underline">محامون دوليون</button>
+<button class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-primary transition-all pb-4 filter-underline">التحكيم الدولي</button>
+</div>
+</section>
+<!-- Team Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="group relative glass-card p-6 overflow-hidden animate-fade-up" style="animation-delay: 0.1s">
+<div class="aspect-[3/4] overflow-hidden mb-6 relative">
+<img alt="Portrait of Alksanaa Forbes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujJysfffeIrMCQYZN8SBFkiahnuTDERiluuIjH8g1TwGlxfAgo3G1IP_JYLiqsoGamAcIB7hHSYkHob8QF1QVfKxPUSX27UathHLF5Dsgn3sXqT8vkq52ajsZbniZKAojwSOzCQWcaCnZtZYVPwxB9YWGiINylv9NiAlrSjoBknlnkp-1HbX-EqX61Q1LEVAoHgOw2YYZoO9T4SyxUPD8C-9Ukt4zmnlxruZOYxrZZamf-hU6fE-pDDErU"/>
+<div class="absolute inset-0 bg-background/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+<a class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="team.html">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">ألكسناء فوربس</h3>
+<p class="font-label-uppercase text-label-uppercase text-on-surface/60 tracking-widest mb-4">Managing Partner</p>
+<button class="w-full py-3 font-label-uppercase text-label-uppercase text-on-surface transition-all view-profile-btn">
+                    View Profile
+                </button>
+</div>
+<!-- Card 2 -->
+<div class="group relative glass-card p-6 overflow-hidden animate-fade-up" style="animation-delay: 0.2s">
+<div class="aspect-[3/4] overflow-hidden mb-6 relative">
+<img alt="Professional portrait of Elksana Ross" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uiFH_qUQkH-dyFnB8J6EHvK9QkmBscWlWuuMCnIh1IhfNm1DO7JQpj5grPtnPjsn3Ikc5KqtnUFj_3Fv6KViP9w9Fm1OTH45Q8s_c7HOXZv7UTkX5wnBN3oAt3cP3B9M-PwW72X2JBS6o4zF8VevKqVGVPNO3vIRnYxrWSHrN-mvD5Fwy5KJO9gihyi7OrXwjMz3Y9TY8Qo_mhB_LsH6g5b2Z0tzB6HHrWTcQfLqxR9_29AeRd6n3AK_2c"/>
+<div class="absolute inset-0 bg-background/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+<a class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="team.html">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">إلكسانا روس</h3>
+<p class="font-label-uppercase text-label-uppercase text-on-surface/60 tracking-widest mb-4">International Counsel</p>
+<button class="w-full py-3 font-label-uppercase text-label-uppercase text-on-surface transition-all view-profile-btn">
+                    View Profile
+                </button>
+</div>
+<!-- Card 3 -->
+<div class="group relative glass-card p-6 overflow-hidden animate-fade-up" style="animation-delay: 0.3s">
+<div class="aspect-[3/4] overflow-hidden mb-6 relative">
+<img alt="Portrait of Alfred X" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ughBTKy1CJyzrYAQXBYrDllezZcjsBCflIdJKY8FzBKtvnpvw46iWQQXmtT5fcRYp283O0XXj9imbWMb7c-Pfqlhz2P_iGL4rrn3EuF9VakjSA7YzqZO0ILqHH0Ngct2YCarYr3xb4hvA07NgrTaMBgI-3nUFnP_UKH6WDEIKYJ6WC7JoVW0pmVJhv6ZRHdhKic6uMQST156jAm_IYrQTvaNeOiFhbg49m3_KHTsv0KRODC0aFYCa_8aQ"/>
+<div class="absolute inset-0 bg-background/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+<a class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="team.html">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">ألفريد إكس</h3>
+<p class="font-label-uppercase text-label-uppercase text-on-surface/60 tracking-widest mb-4">Chief Arbitrator</p>
+<button class="w-full py-3 font-label-uppercase text-label-uppercase text-on-surface transition-all view-profile-btn">
+                    View Profile
+                </button>
+</div>
+<!-- Card 4 -->
+<div class="group relative glass-card p-6 overflow-hidden animate-fade-up" style="animation-delay: 0.4s">
+<div class="aspect-[3/4] overflow-hidden mb-6 relative">
+<img alt="Portrait of Abra Coleman" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ugUEfOdYFV3Os3gMGoEAboZbEzuAagDq3XYzwdf-1Owv0SL5SlG0iqCGfahm-_j0mqptL9lLfOkB7bHA2eNh95nULNWStL0XcHL-bSsnEEEwC5_XQZIgprkhUSvQvfJC206rUxAio_T1GRyIzEMOkjQpK_TOjW6ZyNdib_Tj0nf4a52YeYu-y97vfr_l1AJ30BAD33EQOrTgXCMU8IZ0DLWs1DYuZXSga8-9x9ycp3sz7G3xIlyQuqbvh8"/>
+<div class="absolute inset-0 bg-background/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center gap-4">
+<a class="w-10 h-10 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="team.html">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">أبرا كولمان</h3>
+<p class="font-label-uppercase text-label-uppercase text-on-surface/60 tracking-widest mb-4">Strategic Advisor</p>
+<button class="w-full py-3 font-label-uppercase text-label-uppercase text-on-surface transition-all view-profile-btn">
+                    View Profile
+                </button>
+</div>
+</div>
+</section>
+<!-- AI Chatbot Widget -->
+<div class="fixed bottom-margin-mobile left-margin-mobile z-50">
+<button class="w-16 h-16 rounded-full bg-surface-container border border-primary/50 flex items-center justify-center shadow-2xl ai-orb-pulse backdrop-blur-xl group overflow-hidden" id="ai-trigger">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-background/20 opacity-50"></div>
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">auto_awesome</span>
+</button>
+<div class="hidden absolute bottom-20 left-0 w-80 bg-surface-container-low border border-primary/30 rounded-xl shadow-2xl overflow-hidden glass-card" id="ai-chat">
+<div class="bg-surface-container-high/40 p-4 border-b border-primary/20 flex justify-between items-center">
+<span class="font-label-uppercase text-label-uppercase text-primary">Sovereign AI Assistant</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors" onclick="document.getElementById('ai-chat').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="h-64 p-4 overflow-y-auto font-body-md text-on-surface-variant opacity-80 text-sm">
+<p class="mb-4">أهلاً بك في إيكو ليغال. كيف يمكنني مساعدتك في العثور على الخبير القانوني المناسب اليوم؟</p>
+</div>
+<div class="p-4 border-t border-primary/10">
+<input class="w-full bg-transparent border-b border-primary/40 focus:border-primary outline-none py-2 text-sm text-on-surface" placeholder="اكتب سؤالك هنا..." type="text"/>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Cluster -->
+<footer class="w-full pt-section-gap pb-unit-4 bg-surface-container-lowest border-t border-primary/20 font-body-md text-body-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-primary mb-6">ECO LEGAL</div>
+<p class="text-on-surface-variant opacity-70 mb-4 leading-relaxed">التميز القانوني في عالم متغير. نحن نجمع بين التراث والحداثة لحماية مصالح عملائنا حول العالم.</p>
+</div>
+<div>
+<h4 class="text-primary font-label-uppercase text-label-uppercase mb-6 tracking-widest">تواصل معنا</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="achievements.html">مكاتبنا العالمية</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="about.html">التوظيف</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="blog.html">الإعلام</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-label-uppercase text-label-uppercase mb-6 tracking-widest">روابط هامة</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="index.html">Privacy Policy</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="index.html">Terms of Service</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-all" href="index.html">Cookie Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary font-label-uppercase text-label-uppercase mb-6 tracking-widest">النشرة الإخبارية</h4>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-primary/40 focus:border-primary outline-none py-2 text-sm text-on-surface mb-4" placeholder="البريد الإلكتروني" type="email"/>
+<button class="text-primary hover:text-on-surface transition-all">اشتراك</button>
+</div>
+</div>
+</div>
+<div class="mt-20 border-t border-primary/10 pt-8 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-xs opacity-60">
+<p>© 2024 Eco Legal International. All Rights Reserved. Confidentiality Guaranteed.</p>
+<div class="flex gap-6">
+<span>Regulatory Information</span>
+<span>Security</span>
+</div>
+</div>
+</footer>
+<script>
+    document.getElementById('ai-trigger').addEventListener('click', () => {
+        const chat = document.getElementById('ai-chat');
+        chat.classList.toggle('hidden');
+    });
+
+    // Handle smooth scroll only for internal page hashes if they exist, 
+    // but the edit requested local file links which are handled by standard navigation.
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    const filterButtons = document.querySelectorAll('section button.filter-underline');
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+            filterButtons.forEach(b => {
+                b.classList.remove('active-tab', 'text-primary');
+                b.classList.add('text-on-surface-variant');
+            });
+            this.classList.add('active-tab', 'text-primary');
+            this.classList.remove('text-on-surface-variant');
+        });
+    });
+</script>
+</body></html>
